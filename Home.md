@@ -33,3 +33,4 @@ BIKES AND THEIR RELEASE DATES
 |2|CLASSIC 350|2009|
 
 ## CHROME CONTINENTAL GT
+![Royal-Enfield-Continental-GT-650-chrome](https://user-images.githubusercontent.com/76804924/104406402-3699ea00-5585-11eb-9a61-f0b590a05389.jpg)
